@@ -1,7 +1,7 @@
 ## Step 1 - Outline.
 
 Themes are to be put inside the /3ds/3DShell/themes/ folder. An example would be:
-/3ds/3DShell/themes/magala. In this case "_magala_" would be the name of our theme, and the folder with all our textures. The magala theme consists of one sub folder called colours. Inside each theme you should have the following files. **Ensure you have all of the following files in your theme folder, otherwise it will crash!**
+/3ds/3DShell/themes/magala. In this case "_magala_" would be the name of our theme, and the folder with all our textures and data. The magala theme consists of one sub folder called colours. Inside each theme you should have the following files. **Ensure you have all of the following files in your theme folder without any changes in file names, otherwise it will crash!** If you're not sure where to start, use the default [template](https://mega.nz/#!TVZzVJJQ!TQ-7okLP0pcQmWZ4lF7U1N8NSCbR7G7ORnFItV7mEEc) and make edits one by one and see where it goes. 
 
 - colours folder
 - app.png
