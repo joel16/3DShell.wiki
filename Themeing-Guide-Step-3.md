@@ -1,4 +1,4 @@
-# Colours
+## Colours
 Last but not least, we have colours. Colours are used to make our fonts stand out so that they don't blend in with the image. It also gives the designer the ability to customize certain areas to an extent. As explained in step 1, there are 14 files that handle colours, which can be found in the colours folder of your theme.
 
 Each text file found in the colours folder are in the following format:
