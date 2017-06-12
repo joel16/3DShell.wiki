@@ -38,6 +38,3 @@ Inside the colours folder you'll have the following **14** files:
 - topScreen.txt
 - topScreenBar.txt
 - topScreenMin.txt
-
-
-## [Next page, knowing your textures.](https://github.com/joel16/3DShell/wiki/Theme-Guide-Step-2)
