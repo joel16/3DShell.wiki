@@ -1,4 +1,4 @@
-# Knowing your textures
+## Knowing your textures
 
 ### Icons
 The following are icons that are displayed when browsing directories. Their names are self explanatory. Please keep these at size **28 x 28**, or the outline is going to become messy.
