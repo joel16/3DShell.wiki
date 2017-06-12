@@ -27,3 +27,8 @@ Feel free to play around these as you like, but just don't change the sizes to a
 - Options.png needs to be **246 x 200**
 - Properties.png needs to be **248 x 200**
 - Delete.png needs to be **280 x 130**
+
+
+### Fonts
+Choosing the right font can be a mess sometimes. Some fonts appear larger while some appear really small. It is advised to stick with the original Roboto font that can found in the template until a solution is found. However if time is not your issue, feel free to go hunting for a font that may suit your theme. **Please don't provide any fonts that are illegaly downloaded.**
+
