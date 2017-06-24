@@ -10,6 +10,7 @@ The following are icons that are displayed when browsing directories. Their name
 - img.png
 - system.png
 - txt.png
+- check.png
 - uncheck.png
 - zip.png
 
